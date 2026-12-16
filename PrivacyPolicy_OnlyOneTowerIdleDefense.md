@@ -42,7 +42,7 @@ Cloudflare, which hosts the Coliseum and Tournament server (Android and iOS): ht
 
 Data Retention and Deletion
 
-Data on your device is deleted when you uninstall the App or clear its data. Cloud saves and achievements remain in your Google Play Games or Apple account until you delete them from those services. Analytics data associated with your app instance is kept in Google Analytics for the retention period I have set there (at most 14 months) and then deleted automatically; aggregated statistics that cannot identify you are kept without time limit. Coliseum and Tournament data is kept on my server for as long as these modes are part of the App. Data collected by Google and Apple through their services is otherwise kept and deleted according to their policies linked above. For any request about your data, including access or deletion, contact me at the address below: I will handle it directly or forward it to the relevant provider.
+Data on your device is deleted when you uninstall the App or clear its data. Cloud saves and achievements remain in your Google Play Games or Apple account until you delete them from those services. Analytics data associated with your app instance is kept in Google Analytics for the retention period I have set there (at most 14 months) and then deleted automatically; aggregated statistics that cannot identify you are kept without time limit. Coliseum and Tournament data is kept on my server for as long as these modes are part of the App. Data collected by Google and Apple through their services is otherwise kept and deleted according to their policies linked above. For any request about your data, contact me at the address below: I will handle it directly or forward it to the relevant provider.
 
 Security
 
